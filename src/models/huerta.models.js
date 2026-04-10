@@ -39,7 +39,9 @@ huertaSchema.virtual('voluntariosCount').get(function () {
     return this.voluntarios?.length ?? 0;
 })
 
-export default Huerta
+const Huerta = mongoose.model('Huerta', huertaSchema);
+
+export default Huerta;
 
 
 

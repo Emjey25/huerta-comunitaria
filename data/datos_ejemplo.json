@@ -1,0 +1,60 @@
+{
+  "auth": {
+    "registro": {
+      "nombre": "Juan Perez",
+      "email": "juan@example.com",
+      "password": "password123",
+      "rol": "admin"
+    },
+    "login": {
+      "email": "juan@example.com",
+      "password": "password123"
+    }
+  },
+  "huerta": {
+    "nombre": "Huerta Comunitaria Los Pinos",
+    "descripcion": "Un espacio verde para toda la comunidad.",
+    "ubicacion": {
+      "direccion": "Calle Los Pinos 123",
+      "ciudad": "Bogotá",
+      "provincia": "Distrito Capital",
+      "coordenadas": {
+        "latitud": 4.6097,
+        "longitud": -74.0817
+      }
+    }
+  },
+  "cultivo": {
+    "nombre": "Tomates Cherry",
+    "tipo": "hortaliza",
+    "huerta": "AQUI_ID_DE_LA_HUERTA",
+    "estado": "germinacion",
+    "unidad": "kg",
+    "cantidad": 50,
+    "precio": 1500
+  },
+  "tarea": {
+    "titulo": "Regar Tomates",
+    "descripcion": "Regar los tomates cherry del sector A",
+    "huerta": "AQUI_ID_DE_LA_HUERTA",
+    "asignadoA": "AQUI_ID_DEL_VOLUNTARIO",
+    "cultivo": "AQUI_ID_DEL_CULTIVO",
+    "tipo_tarea": "riego",
+    "estado": "pendiente",
+    "prioridad": "alta"
+  },
+  "donacion": {
+    "donante": {
+      "nombre": "AgroEmpresa S.A.",
+      "tipo": "empresa",
+      "contacto": "info@agroempresa.com"
+    },
+    "huerta": "AQUI_ID_DE_LA_HUERTA",
+    "tipo_donacion": "semillas",
+    "descripcion": "Semillas de tomate y lechuga",
+    "cantidad": 10,
+    "unidad": "paquetes",
+    "valor_estimado": 5000,
+    "estado": "aceptada"
+  }
+}
